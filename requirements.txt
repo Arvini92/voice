@@ -1,0 +1,7 @@
+kokoro
+soundfile
+pydub
+pypdf
+numpy
+torch
+scipy
